@@ -1,4 +1,4 @@
-level 3(island hopping) - short but sweet level with medium difficulty.
+level 4(island hopping) - short but sweet level with medium difficulty.
 
 Two walls move side to side to stop the ball from going from island to island and towards the hole. 
 
